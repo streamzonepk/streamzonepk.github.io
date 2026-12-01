@@ -697,7 +697,6 @@ return `<span class="tile" style="background:${p.color}">${inner}</span>`;
 }
 /* static bits */
 $("#marq").innerHTML = [...ANNOUNCEMENTS, ...ANNOUNCEMENTS].map(t => `<span><svg><use href="#bolt"/></svg>${esc(t)}</span>`).join("");
-$("#bannerLogos").innerHTML = PRODUCTS.slice(0,12).map(p => `<div style="background:${p.color}">${tile(p).replace(/^<span class="tile"[^>]*>|<\/span>$/g,"")}</div>`).join("");
 const catCount = id => PRODUCTS.filter(p => p.cat === id).length;
 const GROUPS = [
 { id:"ent", name:"Entertainment", cats:["streaming","music"] },
