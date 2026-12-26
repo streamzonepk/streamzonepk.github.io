@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-labelledby="title">
-<title id="title">Prime Video</title>
-<rect width="240" height="120" rx="18" fill="#fff"/>
-<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
-<text x="120" y="58" font-size="49" font-weight="700" letter-spacing="-2.5" fill="#172B4D">prime</text>
-<text x="120" y="91" font-size="28" font-weight="700" letter-spacing="1.4" fill="#00A8E0">VIDEO</text>
-</g>
-<path d="M73 98c28 14 68 15 96-2 4-2 8 2 4 6-27 22-76 21-104 2-4-3-1-9 4-6Z" fill="none" stroke="#00A8E0" stroke-width="4" stroke-linecap="round"/>
-<path d="m166 94 11 1-5 10" fill="none" stroke="#00A8E0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 161" role="img" aria-labelledby="title"><title id="title">Prime Video</title><image href="https://upload.wikimedia.org/wikipedia/commons/9/90/Prime_Video_logo_%282024%29.svg" width="512" height="161" preserveAspectRatio="xMidYMid meet"/></svg>
