@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-labelledby="title">
-<title id="title">HBO Max</title>
-<defs><linearGradient id="max" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#EC4899"/></linearGradient></defs>
-<rect width="240" height="120" rx="18" fill="#24113F"/>
-<g font-family="Arial, Helvetica, sans-serif" font-weight="800" text-anchor="middle">
-<text x="120" y="59" font-size="53" letter-spacing="-2" fill="#fff">HBO</text>
-<text x="120" y="96" font-size="34" letter-spacing="3" fill="url(#max)">MAX</text>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 369" role="img" aria-labelledby="title"><title id="title">HBO Max</title><image href="https://upload.wikimedia.org/wikipedia/commons/b/b3/HBO_Max_%282025%29.svg" width="512" height="369" preserveAspectRatio="xMidYMid meet" filter="brightness(0) invert(1)"/></svg>
